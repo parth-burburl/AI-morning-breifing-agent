@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html": "2026-11-01",
-    "github.com/sumant1122/maclet": "2026-11-01",
-    "hazyresearch.stanford.edu/blog/2026-10-12-ncm": "2026-11-01",
-    "github.com/muvon/octomind": "2026-11-01",
-    "arxiv.org/abs/2610.34731": "2026-11-01",
-    "pivotlake.io/blog/its-the-memory-latency-stupid": "2026-11-01",
-    "blog.guillaume-gomez.fr/articles/2026-10-30+sysinfo%3a+fixing+performance+to+retrieve+process+gpu+usage": "2026-11-01",
-    "arxiv.org/abs/2610.30791": "2026-11-01",
-    "lspkit.dev": "2026-11-01",
-    "mobileagent.dev": "2026-11-01",
     "figma.com/blog/training-a-figma-fluent-editing-model": "2026-11-02",
     "github.com/deepseek-ai/dsh-superagent-prototype": "2026-11-02",
     "github.com/palladin/lean-cloud": "2026-11-02",
@@ -309,6 +299,16 @@
     "github.com/bane9/gpuos": "2026-12-01",
     "engineeringexec.tech/posts/agentic-delivery-cycle": "2026-12-01",
     "bentlybro.com/posts/tiiny-z01-deep-dive-part-5-the-bug-hunts": "2026-12-01",
-    "github.com/grapim/grapim/tree/main/research/agent-prs-2026-11": "2026-12-01"
+    "github.com/grapim/grapim/tree/main/research/agent-prs-2026-11": "2026-12-01",
+    "requesty.ai/blog/claude-5-minute-prompt-cache": "2026-12-02",
+    "huggingface.co/amazon-fmr/ergo": "2026-12-02",
+    "expanse.sh/blog/princeton-gpu-cluster": "2026-12-02",
+    "jonadas.com/writing/research/state-of-external-agentic-exposure-2026-baseline": "2026-12-02",
+    "github.com/semianalysisai/inferencex/pull/5304": "2026-12-02",
+    "dtsbourg.me/en/articles/installed-not-trained": "2026-12-02",
+    "bel.belfortlabs.com/about/how-bel-0-works": "2026-12-02",
+    "cs329z.stanford.edu": "2026-12-02",
+    "aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb": "2026-12-02",
+    "pvrlabs.xyz/java-performance/experiments/benchmarking-java-frameworks-512mib.html": "2026-12-02"
   }
 }
