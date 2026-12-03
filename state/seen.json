@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "figma.com/blog/training-a-figma-fluent-editing-model": "2026-11-02",
-    "github.com/deepseek-ai/dsh-superagent-prototype": "2026-11-02",
-    "github.com/palladin/lean-cloud": "2026-11-02",
-    "mcp.brydge-ai.com": "2026-11-02",
-    "wici.ai": "2026-11-02",
-    "m3.sineframe.com/blog/same-model-different-agent": "2026-11-02",
-    "arxiv.org/abs/2610.37741": "2026-11-02",
-    "hacktron.ai/blog/hacking-gnu-savannah": "2026-11-02",
-    "github.com/mantissalabs/mantissa": "2026-11-02",
-    "arxiv.org/abs/2409.02292": "2026-11-02",
     "arxiv.org/abs/2610.41172": "2026-11-03",
     "humansand.ai/blog/gpu-accelerated-weight-teleportation": "2026-11-03",
     "arxiv.org/abs/2610.40564": "2026-11-03",
@@ -309,6 +299,16 @@
     "bel.belfortlabs.com/about/how-bel-0-works": "2026-12-02",
     "cs329z.stanford.edu": "2026-12-02",
     "aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb": "2026-12-02",
-    "pvrlabs.xyz/java-performance/experiments/benchmarking-java-frameworks-512mib.html": "2026-12-02"
+    "pvrlabs.xyz/java-performance/experiments/benchmarking-java-frameworks-512mib.html": "2026-12-02",
+    "arxiv.org/abs/2611.41874": "2026-12-03",
+    "zilliz.com/blog/zilliz-vector-lakebase-generally-available": "2026-12-03",
+    "github.com/nanogenomic/nerfbench": "2026-12-03",
+    "servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai": "2026-12-03",
+    "blog.tiltastech.com/projects/looped-deepseek-v41-recurrent-depth": "2026-12-03",
+    "zellige.ai/research/basinkv-launch": "2026-12-03",
+    "kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding": "2026-12-03",
+    "huawei-csl.com/blog/diff4diff": "2026-12-03",
+    "klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter": "2026-12-03",
+    "modelrift.com/blog/solidcraft-vs-mitcad": "2026-12-03"
   }
 }
