@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "arxiv.org/abs/2610.41172": "2026-11-03",
-    "humansand.ai/blog/gpu-accelerated-weight-teleportation": "2026-11-03",
-    "arxiv.org/abs/2610.40564": "2026-11-03",
-    "baz-scm.github.io/gion": "2026-11-03",
-    "developer.nvidia.com/blog/3-ways-to-boost-moe-inference-on-nvidia-dgx-spark": "2026-11-03",
-    "maknee.github.io/blog/2026/cuda-checkpointing": "2026-11-03",
-    "github.com/hari-kancharla/sdcguard": "2026-11-03",
-    "arxiv.org/abs/2610.34722": "2026-11-03",
-    "pbb.sh/research/agentic-backdoor": "2026-11-03",
-    "github.com/indexable-inc/blaze": "2026-11-03",
     "namespace.so/blog/mac-at-any-scale": "2026-11-04",
     "llamaindex.ai/blog/the-inference-stack-behind-ocria": "2026-11-04",
     "github.com/hscspring/post-training-atlas": "2026-11-04",
@@ -309,6 +299,16 @@
     "kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding": "2026-12-03",
     "huawei-csl.com/blog/diff4diff": "2026-12-03",
     "klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter": "2026-12-03",
-    "modelrift.com/blog/solidcraft-vs-mitcad": "2026-12-03"
+    "modelrift.com/blog/solidcraft-vs-mitcad": "2026-12-03",
+    "github.com/minimax-ai/minimax-m4": "2026-12-04",
+    "twitter.com/superalesha/status/2128183560922444243": "2026-12-04",
+    "fariszr.com/benchmarks": "2026-12-04",
+    "monk.trade/blog/introducing-monkql": "2026-12-04",
+    "huggingface.co/obitresearch/obit-mallard-1.0-27b": "2026-12-04",
+    "axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": "2026-12-04",
+    "georgianailab.substack.com/p/the-state-of-post-training-systems": "2026-12-04",
+    "robert-glaser.de/my-coordinator-agent-was-a-micromanager": "2026-12-04",
+    "chariot.in/news/indic-shift": "2026-12-04",
+    "arxiv.org/abs/2612.03917": "2026-12-04"
   }
 }
