@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "namespace.so/blog/mac-at-any-scale": "2026-11-04",
-    "llamaindex.ai/blog/the-inference-stack-behind-ocria": "2026-11-04",
-    "github.com/hscspring/post-training-atlas": "2026-11-04",
-    "github.com/maddog107/av1gpu": "2026-11-04",
-    "metaview.ai/resources/blog/how-we-built-one-harness-for-every-metaview-agent": "2026-11-04",
-    "github.com/lokadb/lokadb": "2026-11-04",
-    "sf-tensor.com/engineering/formalizing-ptx": "2026-11-04",
-    "commandline.microsoft.com/how-we-built-copilot-cowork-python-to-rust-migration": "2026-11-04",
-    "arxiv.org/abs/2609.13285": "2026-11-04",
-    "github.com/yiteng-chen/neurolume": "2026-11-04",
     "mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop": "2026-11-05",
     "huggingface.co/moonshotai/kimi-k3.1-pro": "2026-11-05",
     "runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels": "2026-11-05",
@@ -309,6 +299,16 @@
     "georgianailab.substack.com/p/the-state-of-post-training-systems": "2026-12-04",
     "robert-glaser.de/my-coordinator-agent-was-a-micromanager": "2026-12-04",
     "chariot.in/news/indic-shift": "2026-12-04",
-    "arxiv.org/abs/2612.03917": "2026-12-04"
+    "arxiv.org/abs/2612.03917": "2026-12-04",
+    "fzakaria.com/2026/12/03/stop-linking-by-symbol": "2026-12-05",
+    "arxiv.org/abs/2612.03907": "2026-12-05",
+    "zergscholar.com/site/agentic-entropic-collapse": "2026-12-05",
+    "github.com/bertaveira/mojosplat": "2026-12-05",
+    "twitter.com/fedesimio/status/2128535157896622356": "2026-12-05",
+    "github.com/thesnarkitecht/pragmatik": "2026-12-05",
+    "fugue-labs.ai/blog/the-terminal-pane-was-the-handoff": "2026-12-05",
+    "arxiv.org/abs/2612.02638": "2026-12-05",
+    "huggingface.co/black-forest-labs/flung-8b": "2026-12-05",
+    "arxiv.org/abs/2611.22019": "2026-12-05"
   }
 }
