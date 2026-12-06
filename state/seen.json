@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop": "2026-11-05",
-    "huggingface.co/moonshotai/kimi-k3.1-pro": "2026-11-05",
-    "runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels": "2026-11-05",
-    "arxiv.org/abs/2611.04169": "2026-11-05",
-    "cleric.ai/blog/how-we-made-evals-100x-cheaper-with-multi-agent-architecture": "2026-11-05",
-    "github.com/microsoft/tokeneconomizer": "2026-11-05",
-    "alphaxiv.org/abs/2611.mistral-large-4": "2026-11-05",
-    "streamvessel.com/blog/mcp-trusted-redirect-uris": "2026-11-05",
-    "blog.mcdview.dev/en/dolibarr-glpi-prestashop-fifteen-years-of-schema": "2026-11-05",
-    "github.com/lz4/lz4/releases/tag/v1.11.0": "2026-11-05",
     "programmingtheloop.com/experiments/swarm-tax": "2026-11-06",
     "gr.inc/blog/how-to-train-a-swarm": "2026-11-06",
     "github.com/hypercubs/weft": "2026-11-06",
@@ -309,6 +299,16 @@
     "fugue-labs.ai/blog/the-terminal-pane-was-the-handoff": "2026-12-05",
     "arxiv.org/abs/2612.02638": "2026-12-05",
     "huggingface.co/black-forest-labs/flung-8b": "2026-12-05",
-    "arxiv.org/abs/2611.22019": "2026-12-05"
+    "arxiv.org/abs/2611.22019": "2026-12-05",
+    "ai-inference-engineering-from-scrat.vercel.app": "2026-12-06",
+    "github.com/jiaminres/drop-the-ffn": "2026-12-06",
+    "github.com/lingster/decodrs": "2026-12-06",
+    "arxiv.org/abs/2611.27112": "2026-12-06",
+    "workerd-os.pages.dev": "2026-12-06",
+    "proactive-compute.stanford.edu": "2026-12-06",
+    "theorbiteconomy.com/research/orbital-ai-heat": "2026-12-06",
+    "dualverse-ai.github.io/pocketrl": "2026-12-06",
+    "axium-lab.com/blog/mcp-rug-pull": "2026-12-06",
+    "dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean": "2026-12-06"
   }
 }
