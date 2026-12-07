@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "programmingtheloop.com/experiments/swarm-tax": "2026-11-06",
-    "gr.inc/blog/how-to-train-a-swarm": "2026-11-06",
-    "github.com/hypercubs/weft": "2026-11-06",
-    "arxiv.org/abs/2610.21711": "2026-11-06",
-    "silasdata.com/llm-playground-inside-architectures": "2026-11-06",
-    "huggingface.co/papers/2611.03998": "2026-11-06",
-    "buoyant.io/blog/distributed-inference-benchmarks-kinference-vs-plain-kubernetes": "2026-11-06",
-    "github.com/rivet-dev/rivet": "2026-11-06",
-    "query.farm/blog/haybarn-2-0": "2026-11-06",
-    "sshhole.com": "2026-11-06",
     "github.com/dsx-ai-factory/nvke": "2026-11-07",
     "frontier.replit.com/sandbox-engine-microvms-part-1": "2026-11-07",
     "airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers": "2026-11-07",
@@ -309,6 +299,16 @@
     "theorbiteconomy.com/research/orbital-ai-heat": "2026-12-06",
     "dualverse-ai.github.io/pocketrl": "2026-12-06",
     "axium-lab.com/blog/mcp-rug-pull": "2026-12-06",
-    "dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean": "2026-12-06"
+    "dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean": "2026-12-06",
+    "openrouter.ai/blog/insights/rag-vs-mcp": "2026-12-07",
+    "github.com/slatedb/slatedb": "2026-12-07",
+    "memgraph.com/blog/small-language-model-text-to-cypher": "2026-12-07",
+    "matmati.dev/posts/software-factory-is-a-conversion-funnel": "2026-12-07",
+    "github.com/christopherrobertbrooks-tech/legacy-gpu-llm-notes": "2026-12-07",
+    "ashutoshai.com/showcase/guides/local-family-medical-companion": "2026-12-07",
+    "blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale": "2026-12-07",
+    "tufalabs.ai/research/tufazip": "2026-12-07",
+    "sikemux.com/blog/bare-minimum-agent-kernel": "2026-12-07",
+    "boringsql.com/posts/how-postgresql-branching": "2026-12-07"
   }
 }
