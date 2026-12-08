@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/dsx-ai-factory/nvke": "2026-11-07",
-    "frontier.replit.com/sandbox-engine-microvms-part-1": "2026-11-07",
-    "airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers": "2026-11-07",
-    "coreauto.com/hitchhikers-guide-to-training-on-compute-islands": "2026-11-07",
-    "tinyfish.ai/blog/lessons-from-building-a-deep-research-system": "2026-11-07",
-    "doubleai.com/research/can-llms-redesign-themselves-as-they-train": "2026-11-07",
-    "devvm.dev": "2026-11-07",
-    "stipend-ai.com/blog/ai-spend-limits-tested": "2026-11-07",
-    "nodeox.com/blog/idle-gpus-waiting-jobs": "2026-11-07",
-    "together.ai/blog/together-compiler-continual-compilation-for-ai-inference": "2026-11-07",
     "github.com/gosha70/code-copilot-team": "2026-11-08",
     "arxiv.org/abs/2609.30468": "2026-11-08",
     "inferact.ai/news/tpu-megakernels": "2026-11-08",
@@ -309,6 +299,16 @@
     "blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale": "2026-12-07",
     "tufalabs.ai/research/tufazip": "2026-12-07",
     "sikemux.com/blog/bare-minimum-agent-kernel": "2026-12-07",
-    "boringsql.com/posts/how-postgresql-branching": "2026-12-07"
+    "boringsql.com/posts/how-postgresql-branching": "2026-12-07",
+    "kodus.io/en/amazon-ergo-vs-claude": "2026-12-08",
+    "research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": "2026-12-08",
+    "github.com/davidnichols-ops/vulcan-egpu": "2026-12-08",
+    "dui.fi/ai/rust-vs-elixir-with-50-agents": "2026-12-08",
+    "github.com/albertcodex/meb-e8-kv": "2026-12-08",
+    "arxiv.org/abs/2612.02898": "2026-12-08",
+    "frisson-labs.com/syte": "2026-12-08",
+    "aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation": "2026-12-08",
+    "github.com/minimax-ai/mflashkv": "2026-12-08",
+    "honeycomb.io/blog/incident-report-ingestion-outage": "2026-12-08"
   }
 }
