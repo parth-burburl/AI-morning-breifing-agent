@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/gosha70/code-copilot-team": "2026-11-08",
-    "arxiv.org/abs/2609.30468": "2026-11-08",
-    "inferact.ai/news/tpu-megakernels": "2026-11-08",
-    "engram.com/blog/learning-in-a-world-of-notes": "2026-11-08",
-    "trajectory.ai/field-notes/intelligence-density": "2026-11-08",
-    "giga.ai/news/one-weight-matrix": "2026-11-08",
-    "opensource.microsoft.com/blog/2026/11/05/accelerate-data-access-for-inference-and-training-with-the-open-source-distributed-accelerator-for-cloud-storage": "2026-11-08",
-    "github.com/ggmm82/righaven": "2026-11-08",
-    "github.com/impossiblecomputing/jacq": "2026-11-08",
-    "stoppels.ch/tar": "2026-11-08",
     "github.com/synchopate/llama-modchip": "2026-11-09",
     "github.com/waywardgeek/ensemble": "2026-11-09",
     "github.com/rikiyat/lm_understand-logs": "2026-11-09",
@@ -309,6 +299,16 @@
     "frisson-labs.com/syte": "2026-12-08",
     "aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation": "2026-12-08",
     "github.com/minimax-ai/mflashkv": "2026-12-08",
-    "honeycomb.io/blog/incident-report-ingestion-outage": "2026-12-08"
+    "honeycomb.io/blog/incident-report-ingestion-outage": "2026-12-08",
+    "magnitude.dev": "2026-12-09",
+    "github.com/facebookresearch/mini-frontier-lab": "2026-12-09",
+    "wisp.binal.pub": "2026-12-09",
+    "github.com/dooly-project/dooly": "2026-12-09",
+    "vssinghh.github.io/leaktap/mcp-top-20-audit.html": "2026-12-09",
+    "cerebellumlabs.ai/blog/post-training-kernel-model": "2026-12-09",
+    "vllm.ai/blog/2026-12-07-sleep-whole-gpu": "2026-12-09",
+    "github.com/manfred-kaiser/fachwerk-mcp": "2026-12-09",
+    "openrouter.ai/state-of-ai/2026": "2026-12-09",
+    "github.com/blivius/dispach": "2026-12-09"
   }
 }
