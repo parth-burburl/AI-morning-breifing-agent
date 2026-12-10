@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/synchopate/llama-modchip": "2026-11-09",
-    "github.com/waywardgeek/ensemble": "2026-11-09",
-    "github.com/rikiyat/lm_understand-logs": "2026-11-09",
-    "github.com/dphnai/nf12": "2026-11-09",
-    "slack.engineering/unified-grid-how-we-re-architected-slack-for-our-largest-customers": "2026-11-09",
-    "huggingface.co/blog/harness-hub/harness-adapters": "2026-11-09",
-    "github.com/tinybiggames/vindexllm": "2026-11-09",
-    "amutable.com/blog/systemd-loves-rust": "2026-11-09",
-    "github.com/amsach/maple": "2026-11-09",
-    "amsach.github.io/maple": "2026-11-09",
     "github.com/omnijev/flide": "2026-11-10",
     "github.com/samir-sarwar/samir-vllm": "2026-11-10",
     "programmiere.de/writing/software-vs-model-local-rag": "2026-11-10",
@@ -309,6 +299,16 @@
     "vllm.ai/blog/2026-12-07-sleep-whole-gpu": "2026-12-09",
     "github.com/manfred-kaiser/fachwerk-mcp": "2026-12-09",
     "openrouter.ai/state-of-ai/2026": "2026-12-09",
-    "github.com/blivius/dispach": "2026-12-09"
+    "github.com/blivius/dispach": "2026-12-09",
+    "minimax.io/blog/mflashkv-open": "2026-12-10",
+    "krea.ai/blog/making-diffusion-go-faster": "2026-12-10",
+    "planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale": "2026-12-10",
+    "modal.com/blog/reprogramming-rubin": "2026-12-10",
+    "github.com/vkuprin/grep-vs-serena-vs-semble": "2026-12-10",
+    "github.com/anton-shuravin/sm100check": "2026-12-10",
+    "digitaliziran.si/2026/12/06/the-expediter-cant-cook.html": "2026-12-10",
+    "github.com/thisis-blake/weight-quant-audit": "2026-12-10",
+    "jeffreywong20.github.io/qscientist": "2026-12-10",
+    "github.com/kaloyan052/prereg-quant/blob/main/docs/forensic_benchmark_180_families.md": "2026-12-10"
   }
 }
