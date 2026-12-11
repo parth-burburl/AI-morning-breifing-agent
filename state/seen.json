@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/omnijev/flide": "2026-11-10",
-    "github.com/samir-sarwar/samir-vllm": "2026-11-10",
-    "programmiere.de/writing/software-vs-model-local-rag": "2026-11-10",
-    "arxiv.org/abs/2608.00325": "2026-11-10",
-    "peachq.org": "2026-11-10",
-    "mitln.github.io/moe-inference-engine": "2026-11-10",
-    "developer.microsoft.com/blog/do-ai-coding-agents-care-about-semver": "2026-11-10",
-    "github.com/davide-troiani/moeshift": "2026-11-10",
-    "redox-os.org/news/virtualized-redox": "2026-11-10",
-    "peng.fyi/post/sysfs-superblock-race": "2026-11-10",
     "arxiv.org/abs/2611.10866": "2026-11-11",
     "docs.modelplane.ai/guides/inference-guide": "2026-11-11",
     "blog.railway.com/p/incident-report-october-security-incident": "2026-11-11",
@@ -309,6 +299,16 @@
     "digitaliziran.si/2026/12/06/the-expediter-cant-cook.html": "2026-12-10",
     "github.com/thisis-blake/weight-quant-audit": "2026-12-10",
     "jeffreywong20.github.io/qscientist": "2026-12-10",
-    "github.com/kaloyan052/prereg-quant/blob/main/docs/forensic_benchmark_180_families.md": "2026-12-10"
+    "github.com/kaloyan052/prereg-quant/blob/main/docs/forensic_benchmark_180_families.md": "2026-12-10",
+    "kushitecapital.org/gpuevolve": "2026-12-11",
+    "honeybadger.io/blog/load-shedding": "2026-12-11",
+    "github.com/triody-ai/trio": "2026-12-11",
+    "github.com/cinderella-man/vramshare": "2026-12-11",
+    "developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": "2026-12-11",
+    "omnara.com/blog/building-a-better-code-mode": "2026-12-11",
+    "mechanical-sympathy.blogspot.com/2014/05/simple-binary-encoding.html": "2026-12-11",
+    "arxiv.org/abs/2612.12042": "2026-12-11",
+    "blog.phoenixrd.com/post-quantum-mls": "2026-12-11",
+    "lwn.net/articles/250967": "2026-12-11"
   }
 }
