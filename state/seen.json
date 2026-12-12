@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "arxiv.org/abs/2611.10866": "2026-11-11",
-    "docs.modelplane.ai/guides/inference-guide": "2026-11-11",
-    "blog.railway.com/p/incident-report-october-security-incident": "2026-11-11",
-    "spellwarden.ai/research/mcp-server-security-2026-11": "2026-11-11",
-    "epoch.ai/publications/inference-performance-index": "2026-11-11",
-    "jamesbox.exe.xyz/artifacts/prepack-revived": "2026-11-11",
-    "pvrlabs.xyz/articles/spring-boot-jdbc-pool-reclaim.html": "2026-11-11",
-    "openathena.ai/blog/marin-535b-architecture": "2026-11-11",
-    "github.com/tensorrails/warmctl": "2026-11-11",
-    "neuracryption.com/research": "2026-11-11",
     "machinelearning.apple.com/research/faster-retrieval": "2026-11-12",
     "github.com/huawei-csl/macaq": "2026-11-12",
     "github.com/tylertms/stela": "2026-11-12",
@@ -309,6 +299,16 @@
     "mechanical-sympathy.blogspot.com/2014/05/simple-binary-encoding.html": "2026-12-11",
     "arxiv.org/abs/2612.12042": "2026-12-11",
     "blog.phoenixrd.com/post-quantum-mls": "2026-12-11",
-    "lwn.net/articles/250967": "2026-12-11"
+    "lwn.net/articles/250967": "2026-12-11",
+    "arxiv.org/abs/2509.24372": "2026-12-12",
+    "github.com/openface-ai/openface": "2026-12-12",
+    "pub.sakana.ai/autosim": "2026-12-12",
+    "github.com/generated-computers/gcpu": "2026-12-12",
+    "alphaxiv.org/abs/2608.11668": "2026-12-12",
+    "github.com/kevins981/levent_agent_reconstruct": "2026-12-12",
+    "arxiv.org/abs/2612.17241": "2026-12-12",
+    "neospe.github.io/notes/mesh-without-kubernetes": "2026-12-12",
+    "huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf": "2026-12-12",
+    "posthog.com/blog/posthog-attack-dec-2026": "2026-12-12"
   }
 }
