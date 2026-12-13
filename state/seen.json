@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "machinelearning.apple.com/research/faster-retrieval": "2026-11-12",
-    "github.com/huawei-csl/macaq": "2026-11-12",
-    "github.com/tylertms/stela": "2026-11-12",
-    "mvakde.github.io/blog/looped-mdlarc": "2026-11-12",
-    "wiz.io/blog/qubole-cross-account-access-abused-in-the-wild": "2026-11-12",
-    "github.com/tensward/tensward": "2026-11-12",
-    "muhammadraza.me/2026/building-agent-sandbox-python": "2026-11-12",
-    "blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100": "2026-11-12",
-    "developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits": "2026-11-12",
-    "depi.security/blog/20261111-backdooring-codex": "2026-11-12",
     "github.com/erdemozkan/kiln": "2026-11-13",
     "lesswrong.com/posts/ehkwcdamhwpawezim/llms-can-learn-some-multi-step-reasoning-on-filler-tokens-2": "2026-11-13",
     "stealthium.io/blog/nvroot": "2026-11-13",
@@ -309,6 +299,16 @@
     "arxiv.org/abs/2612.17241": "2026-12-12",
     "neospe.github.io/notes/mesh-without-kubernetes": "2026-12-12",
     "huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf": "2026-12-12",
-    "posthog.com/blog/posthog-attack-dec-2026": "2026-12-12"
+    "posthog.com/blog/posthog-attack-dec-2026": "2026-12-12",
+    "rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/readme.html": "2026-12-13",
+    "huggingface.co/ukisai/swift-qwen4-35b-a3b-gguf": "2026-12-13",
+    "j4eva.io/blog/doordash-sendbird-pii": "2026-12-13",
+    "github.com/helsingin/roast": "2026-12-13",
+    "arxiv.org/abs/2612.15798": "2026-12-13",
+    "github.com/earendil-works/psh": "2026-12-13",
+    "github.com/abird-ai/zerogravity": "2026-12-13",
+    "arxiv.org/abs/2404.14461": "2026-12-13",
+    "github.com/dj-haley/nocklayer": "2026-12-13",
+    "xcopy.uk/elliotarledge/status/2131454310420803700": "2026-12-13"
   }
 }
