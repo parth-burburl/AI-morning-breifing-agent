@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/erdemozkan/kiln": "2026-11-13",
-    "lesswrong.com/posts/ehkwcdamhwpawezim/llms-can-learn-some-multi-step-reasoning-on-filler-tokens-2": "2026-11-13",
-    "stealthium.io/blog/nvroot": "2026-11-13",
-    "soufraz.com/famous-repos-research": "2026-11-13",
-    "github.com/eon-io/era": "2026-11-13",
-    "akshat57.github.io/blog/population-serving": "2026-11-13",
-    "quesma.com/blog/open-kernel-challenge-top-50-reports": "2026-11-13",
-    "ssd-distill.github.io": "2026-11-13",
-    "beforeyouship.dev/blog/llm-batch-api-pricing": "2026-11-13",
-    "devblogs.microsoft.com/cppblog/c-dynamic-debugging-is-now-generally-available": "2026-11-13",
     "github.com/basetenlabs/deepseek-ultrafast": "2026-11-14",
     "cmpnd.ai/blog/weight-space-programming-dspy.html": "2026-11-14",
     "github.com/214140846/browser-hands": "2026-11-14",
@@ -309,6 +299,16 @@
     "github.com/abird-ai/zerogravity": "2026-12-13",
     "arxiv.org/abs/2404.14461": "2026-12-13",
     "github.com/dj-haley/nocklayer": "2026-12-13",
-    "xcopy.uk/elliotarledge/status/2131454310420803700": "2026-12-13"
+    "xcopy.uk/elliotarledge/status/2131454310420803700": "2026-12-13",
+    "lucumr.pocoo.org/2026/12/13/a-language-for-nobody": "2026-12-14",
+    "rosesecurity.dev/2026/12/07/hiding-in-plain-sight.html": "2026-12-14",
+    "github.com/huldrestreet/vittra": "2026-12-14",
+    "iop.systems/blog/llm-inference": "2026-12-14",
+    "github.com/zach0028/oxil": "2026-12-14",
+    "blog-worker.hachem-betrouni.workers.dev/blog/lisptc": "2026-12-14",
+    "ajaychavda.com/blog/turn-off-superpowers-frontier-models": "2026-12-14",
+    "github.com/jundot/omlx": "2026-12-14",
+    "github.com/rokartur/rscode": "2026-12-14",
+    "timkellogg.me/blog/2026/12/10/zap": "2026-12-14"
   }
 }
