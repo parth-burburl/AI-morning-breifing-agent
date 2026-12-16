@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm": "2026-11-15",
-    "github.com/open-geocode-rs/open-geocode": "2026-11-15",
-    "nikita-pavlichenko.com/blog/every-llm-architecture-change": "2026-11-15",
-    "vercel.com/academy/build-ai-agent-harness": "2026-11-15",
-    "digitalocean.com/blog/serving-kimi-k3-inference-engine": "2026-11-15",
-    "cadenya.com/handwritten/agentic-loop-in-temporal": "2026-11-15",
-    "arxiv.org/abs/2305.17493": "2026-11-15",
-    "github.com/aperiodic-io/tparquet": "2026-11-15",
-    "aws.amazon.com/blogs/containers/aws-nitro-sandboxes-hardware-enforced-workload-isolation-on-amazon-eks": "2026-11-15",
-    "github.com/ggml-org/ggml/releases/tag/v1.0.0": "2026-11-15",
     "tensward.com/blog/gpu-busy-doing-what": "2026-11-16",
     "jordivillar.com/blog/building-a-serverless-clickhouse": "2026-11-16",
     "github.com/sahilg93/arm64-recompiler": "2026-11-16",
@@ -309,6 +299,16 @@
     "tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance": "2026-12-15",
     "kinference.ai": "2026-12-15",
     "sebastianraschka.com/llm-architecture-gallery/memory-calculator": "2026-12-15",
-    "github.com/zach0028/oxil/blob/main/docs/architecture.md": "2026-12-15"
+    "github.com/zach0028/oxil/blob/main/docs/architecture.md": "2026-12-15",
+    "github.com/cleett/amda": "2026-12-16",
+    "go.dev/blog/llm-era": "2026-12-16",
+    "twitter.com/semianalysis_/status/2132922319513239687": "2026-12-16",
+    "codingagentseo.com": "2026-12-16",
+    "github.com/tmlr-group/spatial-harness": "2026-12-16",
+    "ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy": "2026-12-16",
+    "idlemachines.co.uk/essays/weight-space-programming": "2026-12-16",
+    "anyscale.com/blog/migrating-claude-code-traffic": "2026-12-16",
+    "sakana.ai/sakana-code-release": "2026-12-16",
+    "tristanmanchester.com/articles/how-dozens-of-agents-built-tomojax": "2026-12-16"
   }
 }
