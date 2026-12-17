@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "tensward.com/blog/gpu-busy-doing-what": "2026-11-16",
-    "jordivillar.com/blog/building-a-serverless-clickhouse": "2026-11-16",
-    "github.com/sahilg93/arm64-recompiler": "2026-11-16",
-    "mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl": "2026-11-16",
-    "github.com/unblocked/context-engine-simulator": "2026-11-16",
-    "claude.dev/blog/what-a-task-costs-on-opus-5-5": "2026-11-16",
-    "github.com/zk4x/skamandros": "2026-11-16",
-    "hardikmeisheri.github.io/blog/musings-long-context-finetuning.html": "2026-11-16",
-    "getunblocked.com/blog/mcp-connectors-are-not-a-context-engine": "2026-11-16",
-    "arxiv.org/abs/2605.26298": "2026-11-16",
     "arxiv.org/abs/2611.12304": "2026-11-17",
     "blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus": "2026-11-17",
     "nlp.elvissaravia.com/p/my-top-10-eval-papers-of-2026": "2026-11-17",
@@ -309,6 +299,16 @@
     "idlemachines.co.uk/essays/weight-space-programming": "2026-12-16",
     "anyscale.com/blog/migrating-claude-code-traffic": "2026-12-16",
     "sakana.ai/sakana-code-release": "2026-12-16",
-    "tristanmanchester.com/articles/how-dozens-of-agents-built-tomojax": "2026-12-16"
+    "tristanmanchester.com/articles/how-dozens-of-agents-built-tomojax": "2026-12-16",
+    "paradigm.xyz/writing/nanocode": "2026-12-17",
+    "arxiv.org/abs/2612.23814": "2026-12-17",
+    "gimletlabs.ai/blog/gpus-to-wafers": "2026-12-17",
+    "labs.baseten.co/articles/nibbling-open-source-post-training": "2026-12-17",
+    "storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd": "2026-12-17",
+    "ver.ooo/blog/sealab": "2026-12-17",
+    "github.com/karlmagendavid/apex-qwen4-35b-a3b": "2026-12-17",
+    "michaelcgood.com/research/state-of-mcp-security": "2026-12-17",
+    "datanautical.com/case-studies/zero-db-streaming-ml.html": "2026-12-17",
+    "pluralis.ai/blog/decentralized-serving-of-1t-models": "2026-12-17"
   }
 }
