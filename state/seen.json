@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "arxiv.org/abs/2611.12304": "2026-11-17",
-    "blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus": "2026-11-17",
-    "nlp.elvissaravia.com/p/my-top-10-eval-papers-of-2026": "2026-11-17",
-    "fly.io/blog/throwing-out-the-phonebook": "2026-11-17",
-    "leastsquared.substack.com/p/designing-a-multi-agent-architecture": "2026-11-17",
-    "github.com/lazarus-931/carbon": "2026-11-17",
-    "probe-graft.vercel.app/2": "2026-11-17",
-    "balajsaleem.github.io/weight-space-editing": "2026-11-17",
-    "github.com/mitdbg/pgvectorfast": "2026-11-17",
-    "meetneptune.com/engineering/node-to-go-in-two-weeks": "2026-11-17",
     "claude.dev/blog/how-the-claude-code-team-thinks-about-verification": "2026-11-18",
     "github.com/runanywhereai/trnrt": "2026-11-18",
     "horizon-labs.ai": "2026-11-18",
@@ -309,6 +299,16 @@
     "github.com/karlmagendavid/apex-qwen4-35b-a3b": "2026-12-17",
     "michaelcgood.com/research/state-of-mcp-security": "2026-12-17",
     "datanautical.com/case-studies/zero-db-streaming-ml.html": "2026-12-17",
-    "pluralis.ai/blog/decentralized-serving-of-1t-models": "2026-12-17"
+    "pluralis.ai/blog/decentralized-serving-of-1t-models": "2026-12-17",
+    "sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling": "2026-12-18",
+    "safedep.io/blog/artex-in-the-wild": "2026-12-18",
+    "grubel.ai/notes/co-specialization-of-model-and-harness.html": "2026-12-18",
+    "llocus.cc/news/kestrel-blackwell-december-2026": "2026-12-18",
+    "kosem.ai/blog/prompt-injection-as-a-distribution-channel": "2026-12-18",
+    "github.com/zach0028/oxil/blob/main/docs/direct_metal_engine.md": "2026-12-18",
+    "percona.com/blog/introducing-vector-search-in-percona-server-for-mysql": "2026-12-18",
+    "tokenwatt.io/blog/pretraining-326m-model-one-workstation-gpu.html": "2026-12-18",
+    "vlm.run/blog/realtime-api": "2026-12-18",
+    "arxiv.org/abs/2612.18018": "2026-12-18"
   }
 }
