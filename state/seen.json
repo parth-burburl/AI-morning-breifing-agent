@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "claude.dev/blog/how-the-claude-code-team-thinks-about-verification": "2026-11-18",
-    "github.com/runanywhereai/trnrt": "2026-11-18",
-    "horizon-labs.ai": "2026-11-18",
-    "piszczek.pl/blog/looped-transformers-explained": "2026-11-18",
-    "github.com/apimodels/llm-agent-field-notes/blob/main/cost-per-task.md": "2026-11-18",
-    "notebook.tines.com/writing/anatomy-of-a-3b-step": "2026-11-18",
-    "unbundling.github.io": "2026-11-18",
-    "confidentialinference.net": "2026-11-18",
-    "tensward.com/blog/huge-pages-llama-cpp": "2026-11-18",
-    "tailscale.com/blog/netmap-caching": "2026-11-18",
     "energy-based-reasoners.github.io": "2026-11-19",
     "arxiv.org/abs/2611.23022": "2026-11-19",
     "opensourcemalware.com/blog/agent-framework-pypi-compromised": "2026-11-19",
@@ -309,6 +299,16 @@
     "percona.com/blog/introducing-vector-search-in-percona-server-for-mysql": "2026-12-18",
     "tokenwatt.io/blog/pretraining-326m-model-one-workstation-gpu.html": "2026-12-18",
     "vlm.run/blog/realtime-api": "2026-12-18",
-    "arxiv.org/abs/2612.18018": "2026-12-18"
+    "arxiv.org/abs/2612.18018": "2026-12-18",
+    "github.com/libjpeg-turbo/libjpeg-turbo/discussions/959": "2026-12-19",
+    "duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices": "2026-12-19",
+    "arxiv.org/abs/2601.06564": "2026-12-19",
+    "huggingface.co/unsloth/nemochonk-nano-95b-a7b-preview-gguf": "2026-12-19",
+    "amd.com/en/developer/resources/technical-articles/2026/nextron-on-amd-instinct-gpu.html": "2026-12-19",
+    "goombalab.github.io/blog/2026/ark-part1": "2026-12-19",
+    "philipychen.com/writing/replicate-vs-shard": "2026-12-19",
+    "research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-19",
+    "blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised": "2026-12-19",
+    "developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": "2026-12-19"
   }
 }
