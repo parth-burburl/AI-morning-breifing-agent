@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "energy-based-reasoners.github.io": "2026-11-19",
-    "arxiv.org/abs/2611.23022": "2026-11-19",
-    "opensourcemalware.com/blog/agent-framework-pypi-compromised": "2026-11-19",
-    "huggingface.co/harness-hub/qwen3.8-27b-pi-adapted": "2026-11-19",
-    "github.com/adityadebnath009/project-m": "2026-11-19",
-    "sid.ai/research/sid-2-technical-report": "2026-11-19",
-    "standardkernel.com/blog/intel-gaudi2-outperforms-h100": "2026-11-19",
-    "arxiv.org/abs/2611.22674": "2026-11-19",
-    "permit.io/blog/oauth-on-mcp": "2026-11-19",
-    "blog.voyageai.com/2026/11/18/wayfinder-code-search": "2026-11-19",
     "github.com/kmiq/articles/blob/main/choosing-the-inference-stack-for-voice-ai.md": "2026-11-20",
     "arxiv.org/abs/2611.23174": "2026-11-20",
     "runway.com/news/research/real-time-video-at-batch-size-one": "2026-11-20",
@@ -309,6 +299,16 @@
     "philipychen.com/writing/replicate-vs-shard": "2026-12-19",
     "research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-19",
     "blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised": "2026-12-19",
-    "developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": "2026-12-19"
+    "developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension": "2026-12-19",
+    "praex.ai/blog/our-lora-was-all-zeros": "2026-12-20",
+    "safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase": "2026-12-20",
+    "github.com/nvidia/noca": "2026-12-20",
+    "sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html": "2026-12-20",
+    "openai.com/index/faster-inference-with-etched": "2026-12-20",
+    "anthropic.com/research/multi-agent-governance": "2026-12-20",
+    "arxiv.org/abs/2608.17981": "2026-12-20",
+    "developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": "2026-12-20",
+    "github.com/waterbongo/b70-soft-mxfp4": "2026-12-20",
+    "github.com/manish59/rigel": "2026-12-20"
   }
 }
