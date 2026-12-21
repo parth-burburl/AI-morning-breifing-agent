@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/kmiq/articles/blob/main/choosing-the-inference-stack-for-voice-ai.md": "2026-11-20",
-    "arxiv.org/abs/2611.23174": "2026-11-20",
-    "runway.com/news/research/real-time-video-at-batch-size-one": "2026-11-20",
-    "huggingface.co/blog/mps-pytorch-2-15": "2026-11-20",
-    "cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system": "2026-11-20",
-    "zenodo.org/records/24321025": "2026-11-20",
-    "techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%c2%ae-on-windows-run-larger-local-ai-models-across-pcs/4574602": "2026-11-20",
-    "tabbyml.github.io/weight-space-playground": "2026-11-20",
-    "github.com/aagam-bothara/rigtune": "2026-11-20",
-    "scrivano.org/posts/2026-11-18-velarx": "2026-11-20",
     "github.com/pug-sh/pug": "2026-11-21",
     "github.com/tejachavali/prefixwise": "2026-11-21",
     "tensorlean.ai": "2026-11-21",
@@ -309,6 +299,16 @@
     "arxiv.org/abs/2608.17981": "2026-12-20",
     "developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": "2026-12-20",
     "github.com/waterbongo/b70-soft-mxfp4": "2026-12-20",
-    "github.com/manish59/rigel": "2026-12-20"
+    "github.com/manish59/rigel": "2026-12-20",
+    "arxiv.org/abs/2611.34923": "2026-12-21",
+    "railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby": "2026-12-21",
+    "hybridinference.org": "2026-12-21",
+    "prune-agents.vercel.app/case-studies": "2026-12-21",
+    "github.com/anemll/anemll-forge/tree/qwen4-35b": "2026-12-21",
+    "lkuffo.com/duckdb-vector-search-on-phone": "2026-12-21",
+    "primeintellect.one/blog/intellect-4": "2026-12-21",
+    "chabot.dev/blog/benchmarking-the-performance-fixes-agents-were-sure-about": "2026-12-21",
+    "github.com/deepseek-ai/3fs": "2026-12-21",
+    "github.com/lschaffer/hypura": "2026-12-21"
   }
 }
