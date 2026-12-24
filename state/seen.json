@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "gvisor.dev": "2026-11-23",
-    "rightnowai.co/blog/bit-identical-fp4-moe-kernels-on-blackwell": "2026-11-23",
-    "lesswrong.com/posts/7wzwulp3hhyblmkfo/models-can-communicate-via-inference-servers-despite-being": "2026-11-23",
-    "regulai-security.com/research/43-mcp-servers-on-one-laptop": "2026-11-23",
-    "arxiv.org/abs/2611.09891": "2026-11-23",
-    "huggingface.co/eltokh7/inkling-2-mini-decision": "2026-11-23",
-    "amund.blog/modded-nanogpt-sub-30s-record-attempt": "2026-11-23",
-    "github.com/chizy7/tether/blob/master/docs/replay.md": "2026-11-23",
-    "github.com/janbjorge/straum": "2026-11-23",
-    "reiver.link/atproto/falsehoods-programmers-believe": "2026-11-23",
     "kudelskisecurity.com/research/sandboxing-coding-agents": "2026-11-24",
     "nathan.rs/posts/detllm": "2026-11-24",
     "tanstack.com/blog/tanstack-db-1.0-rc1-going-all-in-on-oracles": "2026-11-24",
@@ -309,6 +299,16 @@
     "research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": "2026-12-23",
     "arxiv.org/abs/2612.32598": "2026-12-23",
     "photoroom.com/inside-photoroom/minimax-h3-video-inference-from-30-s-to-2-7-s": "2026-12-23",
-    "garygitton.com/notes/rattle-lineage-audit": "2026-12-23"
+    "garygitton.com/notes/rattle-lineage-audit": "2026-12-23",
+    "github.com/erfanzar/inferrex": "2026-12-24",
+    "baseten.co/blog/inference-engineering-for-decision-models": "2026-12-24",
+    "delphicalpha.substack.com/p/research-ai-models-dont-predict-markets": "2026-12-24",
+    "cybedefend.com/en/blog/ai-coding-agent-sandbox-escape": "2026-12-24",
+    "zaidmukaddam.com/blog/introducing-kestrel": "2026-12-24",
+    "relace.ai/blog/disgustingly-efficient-inference": "2026-12-24",
+    "bench.synteq.com": "2026-12-24",
+    "zori.metravod.dev": "2026-12-24",
+    "doubleai.com/research/compression-and-mechanistic-intervention": "2026-12-24",
+    "go-ape.jairus.dev": "2026-12-24"
   }
 }
