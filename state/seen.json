@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "kudelskisecurity.com/research/sandboxing-coding-agents": "2026-11-24",
-    "nathan.rs/posts/detllm": "2026-11-24",
-    "tanstack.com/blog/tanstack-db-1.0-rc1-going-all-in-on-oracles": "2026-11-24",
-    "strandsagents.com/blog/introducing-strands-decider-v2": "2026-11-24",
-    "mbzuai-oryx.github.io/loopedwsp": "2026-11-24",
-    "huggingface.co/nari-labs/qwen3.8-27b-nariq-gguf": "2026-11-24",
-    "huggingface.co/blog/harness-adapters-at-scale": "2026-11-24",
-    "github.com/bohmian-ai/wyrd": "2026-11-24",
-    "docs.pixeldrain.com/posts/2024-03-07_network_optimizations": "2026-11-24",
-    "research.google/blog/supercharging-transformer-residual-connections": "2026-11-24",
     "github.com/saltwater-research/seabraid": "2026-11-25",
     "twitter.com/ahmedmm72234641/status/2124869402634129901": "2026-11-25",
     "fastpathlabs.ai/blog/fastpath-agentic-recipe": "2026-11-25",
@@ -309,6 +299,16 @@
     "bench.synteq.com": "2026-12-24",
     "zori.metravod.dev": "2026-12-24",
     "doubleai.com/research/compression-and-mechanistic-intervention": "2026-12-24",
-    "go-ape.jairus.dev": "2026-12-24"
+    "go-ape.jairus.dev": "2026-12-24",
+    "huggingface.co/nvidia/nvidia-nemotron-labs-dory2.0-4b-gguf": "2026-12-25",
+    "quesma.com/blog/gguf-backdoor": "2026-12-25",
+    "martinalderson.com/posts/inference-economics-overview": "2026-12-25",
+    "kevinsaison.wordpress.com/2026/12/24/reproducing-concurrency-bugs-from-a-seed": "2026-12-25",
+    "flashuniq.com": "2026-12-25",
+    "pydantic.dev/articles/trustworthy-agent-primitives": "2026-12-25",
+    "github.com/vllm-project/vllm": "2026-12-25",
+    "github.com/okezieowen/nanogpu": "2026-12-25",
+    "github.com/hama-o/cap-diff": "2026-12-25",
+    "github.com/tencent-hunyuan/hy4.1-flash": "2026-12-25"
   }
 }
