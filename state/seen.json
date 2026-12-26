@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/saltwater-research/seabraid": "2026-11-25",
-    "twitter.com/ahmedmm72234641/status/2124869402634129901": "2026-11-25",
-    "fastpathlabs.ai/blog/fastpath-agentic-recipe": "2026-11-25",
-    "safeguards.anthropic.com/2026/siren": "2026-11-25",
-    "astral.sh/blog/securing-from-supply-chain-attacks": "2026-11-25",
-    "github.com/caistro-labs/poros": "2026-11-25",
-    "claude.com/resources/articles/skills-over-mcp-tasks-and-more": "2026-11-25",
-    "langchain.com/blog/full-text-search-in-smithdb-designing-an-inverted-index-for-object-storage": "2026-11-25",
-    "engram.com/blog/lora-size": "2026-11-25",
-    "github.com/sam-codesai/sutradb": "2026-11-25",
     "github.com/mikewolfd/fast-silicon": "2026-11-26",
     "metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss": "2026-11-26",
     "github.com/threatdefence/agentic-attack-detections": "2026-11-26",
@@ -309,6 +299,16 @@
     "github.com/vllm-project/vllm": "2026-12-25",
     "github.com/okezieowen/nanogpu": "2026-12-25",
     "github.com/hama-o/cap-diff": "2026-12-25",
-    "github.com/tencent-hunyuan/hy4.1-flash": "2026-12-25"
+    "github.com/tencent-hunyuan/hy4.1-flash": "2026-12-25",
+    "github.com/italianconcerto/roguelm": "2026-12-26",
+    "developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "2026-12-26",
+    "csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf": "2026-12-26",
+    "blog.cloudflare.com/tepd-disaggregation": "2026-12-26",
+    "github.com/blaneart/chatporteur": "2026-12-26",
+    "github.com/symbolia-assurance/hybrid-cls-v2": "2026-12-26",
+    "blog.squeezebits.com/disaggregated-inference-on-apple-silicon-npu-prefill-and-gpu-decode-67176": "2026-12-26",
+    "representation-personal-site.vercel.app/writing/learned-pruning": "2026-12-26",
+    "github.com/cr0sh/leo-public": "2026-12-26",
+    "github.com/gonzaa21/flowreplay": "2026-12-26"
   }
 }
