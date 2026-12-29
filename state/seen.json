@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization": "2026-11-28",
-    "cesarsotovalero.net/blog/your-model-is-a-dependency.html": "2026-11-28",
-    "newsletter.semianalysis.com/p/trainium3-inferencex": "2026-11-28",
-    "arxiv.org/abs/2608.09867": "2026-11-28",
-    "alexselzer.com/posts/large-batch-local-inference": "2026-11-28",
-    "a-r-r-o-w.github.io/blog/00006_compiling_python_to_sass": "2026-11-28",
-    "mit-han-lab.github.io/qda-blog": "2026-11-28",
-    "github.com/tony-stark2025/piton": "2026-11-28",
-    "locally.build/blog/2026-11-27/introducing-locally-for-azure-and-entra": "2026-11-28",
-    "fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime": "2026-11-28",
     "theoric.com/blog/building_virtual_hardware_for_real_performance": "2026-11-29",
     "wanabai.com/build-finder/paper.html": "2026-11-29",
     "github.com/rxxusp/wt-radar": "2026-11-29",
@@ -309,6 +299,16 @@
     "git.stilldeadco.de/radiance/radiance-ro": "2026-12-28",
     "github.com/anatolykoptev/oxmcp": "2026-12-28",
     "nvidia.github.io/openshell-research/dev-notes/posts/2026-12-18-confinement-problem-part-1": "2026-12-28",
-    "arkaung.github.io/smol-cifar": "2026-12-28"
+    "arkaung.github.io/smol-cifar": "2026-12-28",
+    "arxiv.org/abs/2612.32252": "2026-12-29",
+    "github.com/roman01la/nvgpu-apple-kext": "2026-12-29",
+    "github.com/atomicbot-ai/atomic-engine": "2026-12-29",
+    "code-explorer.app/blog/engineering/why-code-graph-performance-matters": "2026-12-29",
+    "github.com/aks2002aks/openbim-editor": "2026-12-29",
+    "github.com/satmihir/re-agent": "2026-12-29",
+    "research.bioscope.ai/posts/agentic-weight-space-pruning": "2026-12-29",
+    "crawlcheck.io/blog/googles-googlebot-verification-rule-passes-any-google-cloud-server": "2026-12-29",
+    "yamen-morgan1213.github.io": "2026-12-29",
+    "zuhalsicimkaradavut.com/blackwell-atlas": "2026-12-29"
   }
 }
