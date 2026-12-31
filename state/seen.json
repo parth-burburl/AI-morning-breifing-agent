@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "github.com/quixiai/nvdriver": "2026-11-30",
-    "thegit.ai/blog/when-a-shorter-prompt-costs-more": "2026-11-30",
-    "github.com/simonharrer/makethisbigger": "2026-11-30",
-    "andreyfradkin.com/assets/personalizedllms.pdf": "2026-11-30",
-    "arxiv.org/abs/2611.27425": "2026-11-30",
-    "nullprogram.com/blog/2026/11/27": "2026-11-30",
-    "github.com/stevesujo/holix": "2026-11-30",
-    "james-carr.org/posts/2026-11-28-introducing-ankusa-the-webhook-ingestion-framework-i-always-wanted-to-build": "2026-11-30",
-    "github.com/th0rgal/satmux": "2026-11-30",
-    "github.com/0xsufi/vastre": "2026-11-30",
     "cfc87.github.io/blog/end-to-end-nvfp4-inkling-2-mini": "2026-12-01",
     "deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production": "2026-12-01",
     "ruxu.dev/articles/ai/build-an-ai-agent-skills": "2026-12-01",
@@ -309,6 +299,16 @@
     "github.com/simeronai/marlin": "2026-12-30",
     "github.com/sh3lan93/glight": "2026-12-30",
     "ctxflow.sh/blog/open-groundedness-models-for-rag": "2026-12-30",
-    "github.com/hamb1y/nimblechonk": "2026-12-30"
+    "github.com/hamb1y/nimblechonk": "2026-12-30",
+    "daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe": "2026-12-31",
+    "github.com/arargon/natemu": "2026-12-31",
+    "github.com/dhanesh-code/vx": "2026-12-31",
+    "github.com/mrkkew/awesome-loop-transformers": "2026-12-31",
+    "github.com/allengeer/gpupipeline": "2026-12-31",
+    "neargpu.com": "2026-12-31",
+    "github.com/curtisdslone/velocity": "2026-12-31",
+    "wyun100.github.io/ai-video-mcp-cookbook/posts/6-production-guardrails-from-shipping-ai-video-adapters-to-open-source-editors": "2026-12-31",
+    "cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference": "2026-12-31",
+    "alphaxiv.org/abs/2612.double-dissociation": "2026-12-31"
   }
 }
