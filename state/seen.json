@@ -1,15 +1,5 @@
 {
   "delivered": {
-    "cfc87.github.io/blog/end-to-end-nvfp4-inkling-2-mini": "2026-12-01",
-    "deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production": "2026-12-01",
-    "ruxu.dev/articles/ai/build-an-ai-agent-skills": "2026-12-01",
-    "github.com/cinderella-man/drmshare": "2026-12-01",
-    "weights-as-code.pages.dev": "2026-12-01",
-    "github.com/chakib-belgaid/bp-tracker": "2026-12-01",
-    "github.com/bane9/gpuos": "2026-12-01",
-    "engineeringexec.tech/posts/agentic-delivery-cycle": "2026-12-01",
-    "bentlybro.com/posts/tiiny-z01-deep-dive-part-5-the-bug-hunts": "2026-12-01",
-    "github.com/grapim/grapim/tree/main/research/agent-prs-2026-11": "2026-12-01",
     "requesty.ai/blog/claude-5-minute-prompt-cache": "2026-12-02",
     "huggingface.co/amazon-fmr/ergo": "2026-12-02",
     "expanse.sh/blog/princeton-gpu-cluster": "2026-12-02",
@@ -309,6 +299,16 @@
     "github.com/curtisdslone/velocity": "2026-12-31",
     "wyun100.github.io/ai-video-mcp-cookbook/posts/6-production-guardrails-from-shipping-ai-video-adapters-to-open-source-editors": "2026-12-31",
     "cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference": "2026-12-31",
-    "alphaxiv.org/abs/2612.double-dissociation": "2026-12-31"
+    "alphaxiv.org/abs/2612.double-dissociation": "2026-12-31",
+    "river.ai/river-1-base": "2027-01-01",
+    "hshrun.org": "2027-01-01",
+    "lukasschwab.me/blog/gen/pass-at-k.html": "2027-01-01",
+    "github.com/epistates/cmetal": "2027-01-01",
+    "github.com/ataraxy-labs/bloodykernel": "2027-01-01",
+    "maskray.me/blog/should-auld-lld-be-forgot": "2027-01-01",
+    "github.com/maralski/dory2-metal": "2027-01-01",
+    "arxiv.org/abs/2612.41668": "2027-01-01",
+    "arxiv.org/abs/2612.41896": "2027-01-01",
+    "milvus.io/blog/milvus-docker-images-security-advisory.md": "2027-01-01"
   }
 }
